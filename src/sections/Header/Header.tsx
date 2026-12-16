@@ -99,6 +99,8 @@ const Header = () => {
               <img
                 src="/svg/BMGK.svg"
                 alt="BMGK.tech"
+                width={71}
+                height={32}
                 style={{
                   height: 32,
                   width: "auto",
@@ -201,6 +203,8 @@ const Header = () => {
                 <img
                   src="/svg/BMGK.svg"
                   alt="BMGK.tech"
+                  width={62}
+                  height={28}
                   style={{ height: 28, width: "auto" }}
                 />
               </Drawer.Title>

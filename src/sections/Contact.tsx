@@ -108,6 +108,8 @@ const Contact = () => {
                     <img
                       src="/svg/linkedin.svg"
                       alt=""
+                      width={20}
+                      height={20}
                       style={{ width: 20, height: 20 }}
                     />
                   </Flex>

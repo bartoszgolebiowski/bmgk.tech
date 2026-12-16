@@ -106,7 +106,7 @@
   "Products description": "Narzędzia, które tworzymy i używamy codziennie, aby dostarczać oprogramowanie PLC szybciej i pewniej.",
   "Product1": "VASS PLC Creator",
   "Product1 badge": "Wkrótce",
-  "Product1 link": "Dowiedz się więcej",
+  "Product1 link": "Dowiedz się więcej o {{product}}",
   "Product1 Description": "Gotowy generator kodu PLC w standardzie VASS. Tworzy paczkę projektu gotową do importu przez TIA Project Importer — z możliwością dostosowania do Twojego procesu.",
   "Product1 Description1": "Przyspiesza proces pisania programów PLC.",
   "Product1 Description2": "Lepsza i wygodniejsza forma programowania.",
@@ -124,7 +124,7 @@
   "Product2 Description2": "Zestaw narzędzi pomagających w tworzeniu własnych reguł generowania.",
   "Product2 Description3": "Oddzielna biblioteka do definiowania i importowania struktury linii produkcyjnej.",
   "Product2 Description4": "Wsparcie dla konwersji biblioteki TIA z projektu do formatu klas C#.",
-  "Visit website": "Odwiedź stronę",
+  "Visit website": "Odwiedź stronę {{product}}",
 
   "Custom": "Na miarę",
   "Custom eyebrow": "Elastycznie od podstaw",

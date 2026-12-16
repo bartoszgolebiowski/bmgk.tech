@@ -85,6 +85,8 @@ const ProductItem = ({
           <img
             src={logo}
             alt={`${productName} logo`}
+            width={84}
+            height={84}
             style={{
               position: "relative",
               maxWidth: 180,
@@ -140,7 +142,7 @@ const ProductItem = ({
             _hover={{ bg: "accent.50" }}
           >
             <a href={titleHref} {...externalProps}>
-              {t(linkLabel)}
+              {t(linkLabel, { product: productName })}
               {!isInternal && <ExternalLinkIcon width={16} height={16} />}
             </a>
           </Button>

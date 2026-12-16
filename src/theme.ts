@@ -1,7 +1,9 @@
 import { createSystem, defaultConfig, defineConfig } from "@chakra-ui/react";
 
+// `--font-inter` is defined by next/font in pages/_app.tsx. The named
+// fallbacks only apply before hydration or if the variable is missing.
 const inter =
-  "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
+  "var(--font-inter, 'Inter'), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif";
 
 const mono =
   "'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace";

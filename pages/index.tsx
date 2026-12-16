@@ -20,7 +20,8 @@ import Contact from "../src/sections/Contact";
 import Footer from "../src/sections/Footer/Footer";
 
 const SITE_URL = "https://bmgk.tech";
-const SITE_IMAGE = `${SITE_URL}/svg/BMGK.svg`;
+// Social networks do not render SVG previews, so a 1200x630 PNG is used.
+const SITE_IMAGE = `${SITE_URL}/og.png`;
 
 export const getStaticProps: GetStaticProps = async ({ locale }) => ({
   props: {
@@ -62,15 +63,21 @@ function Home() {
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
         <meta property="og:image" content={SITE_IMAGE} />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={title} />
         <meta
           property="og:locale"
           content={language === "pl" ? "pl_PL" : "en_US"}
         />
+        <meta property="og:locale:alternate" content={language === "pl" ? "en_US" : "pl_PL"} />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={SITE_IMAGE} />
+        <meta name="twitter:image:alt" content={title} />
       </Head>
 
       <SkipLink />

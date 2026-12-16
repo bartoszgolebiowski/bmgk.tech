@@ -188,6 +188,8 @@ const AboutUs = () => {
                   <img
                     src="/svg/aboutUs.svg"
                     alt={t("About us illustration alt")}
+                    width={1138}
+                    height={860}
                     style={{
                       position: "relative",
                       width: "100%",

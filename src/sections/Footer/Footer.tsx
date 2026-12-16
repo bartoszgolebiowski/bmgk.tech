@@ -40,6 +40,8 @@ const Footer = () => {
                 <img
                   src="/svg/BMGK.svg"
                   alt="BMGK.tech"
+                  width={66}
+                  height={30}
                   style={{
                     height: 30,
                     width: "auto",
@@ -59,7 +61,7 @@ const Footer = () => {
               fontWeight={700}
               letterSpacing="0.08em"
               textTransform="uppercase"
-              color="whiteAlpha.500"
+              color="whiteAlpha.600"
               mb={4}
             >
               {t("Navigation")}
@@ -85,7 +87,7 @@ const Footer = () => {
               fontWeight={700}
               letterSpacing="0.08em"
               textTransform="uppercase"
-              color="whiteAlpha.500"
+              color="whiteAlpha.600"
               mb={4}
             >
               {t("Contact")}
@@ -117,6 +119,8 @@ const Footer = () => {
                   <img
                     src="/svg/linkedin.svg"
                     alt=""
+                    width={18}
+                    height={18}
                     style={{ width: 18, height: 18 }}
                   />
                 </a>
