@@ -12,6 +12,7 @@ import {
   Text,
   useDisclosure,
 } from "@chakra-ui/react";
+import { useRouter } from "next/router";
 import { useTranslation } from "next-i18next/pages";
 
 import LanguageSelect from "../../components/LanguageSelect";
@@ -39,20 +40,27 @@ type NavLink = {
 
 const Header = () => {
   const { t } = useTranslation();
+  const router = useRouter();
   const { open, onOpen, onClose, setOpen } = useDisclosure();
   const scrolled = useScrolled();
   const active = useActiveSection(SECTION_IDS);
 
+  // The section anchors only exist on the home page; elsewhere they
+  // need the page in front of the hash or the link does nothing.
+  const sectionHref = (id: string) =>
+    router.pathname === "/" ? `#${id}` : `/#${id}`;
+
   const links = React.useMemo<NavLink[]>(
     () => [
-      { id: "aboutUs", href: "#aboutUs", label: t("About us") },
-      { id: "services", href: "#services", label: t("Services") },
-      { id: "platform", href: "#platform", label: t("Platform") },
-      { id: "products", href: "#products", label: t("Products") },
-      { id: "custom", href: "#custom", label: t("Custom") },
-      { id: "downloads", href: "#downloads", label: t("Downloads") },
+      { id: "aboutUs", href: sectionHref("aboutUs"), label: t("About us") },
+      { id: "services", href: sectionHref("services"), label: t("Services") },
+      { id: "platform", href: sectionHref("platform"), label: t("Platform") },
+      { id: "products", href: sectionHref("products"), label: t("Products") },
+      { id: "custom", href: sectionHref("custom"), label: t("Custom") },
+      { id: "downloads", href: sectionHref("downloads"), label: t("Downloads") },
     ],
-    [t]
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [t, router.pathname]
   );
 
   const linkStyles = (isActive: boolean) => ({
@@ -64,6 +72,11 @@ const Header = () => {
     color: isActive ? "white" : "whiteAlpha.800",
     bg: isActive ? "brand.500" : "transparent",
     transition: "background-color .15s ease, color .15s ease",
+    _focusVisible: {
+      outline: "3px solid",
+      outlineColor: "brand.400",
+      outlineOffset: "2px",
+    },
     _hover: {
       color: "white",
       bg: isActive ? "brand.400" : "whiteAlpha.100",
@@ -91,7 +104,7 @@ const Header = () => {
           <Flex align="center" justify="space-between" h={{ base: 16, md: 20 }}>
             <Link
               href="#hero"
-              aria-label="BMGK.tech — home"
+              aria-label="BMGK.tech home"
               display="inline-flex"
               alignItems="center"
               _hover={{ textDecoration: "none" }}
@@ -155,7 +168,7 @@ const Header = () => {
                 borderRadius="full"
                 _hover={{ bg: "brand.500", textDecoration: "none" }}
               >
-                <a href="#contact">{t("Contact")}</a>
+                <a href={sectionHref("contact")}>{t("Contact")}</a>
               </Button>
 
               <IconButton
@@ -213,7 +226,7 @@ const Header = () => {
               <Stack as="nav" aria-label={t("Main navigation")} gap={1} mt={4}>
                 {([
                   ...links,
-                  { id: "contact", href: "#contact", label: t("Contact") },
+                  { id: "contact", href: sectionHref("contact"), label: t("Contact") },
                 ] as NavLink[]).map((link) => {
                   const isActive = active === link.id;
 
@@ -221,6 +234,11 @@ const Header = () => {
                     <Link
                       key={link.href}
                       href={link.href}
+                      _focusVisible={{
+                        outline: "3px solid",
+                        outlineColor: "brand.400",
+                        outlineOffset: "2px",
+                      }}
                       {...(link.external
                         ? { target: "_blank", rel: "noopener noreferrer" }
                         : { onClick: onClose })}
@@ -266,7 +284,7 @@ const Header = () => {
                 borderRadius="full"
                 _hover={{ bg: "brand.700" }}
               >
-                <a href="#contact" onClick={onClose}>
+                <a href={sectionHref("contact")} onClick={onClose}>
                   {t("Contact")}
                 </a>
               </Button>

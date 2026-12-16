@@ -70,7 +70,7 @@ const VassWorkflow = () => {
                   </Flex>
                   <Text
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     fontWeight={700}
                     letterSpacing="0.14em"
                     color="ink.400"

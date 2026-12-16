@@ -127,7 +127,7 @@ const ContactForm = () => {
     } catch (error) {
       toaster.create({
         title: t("Email was not sent"),
-        description: t("Try again!"),
+        description: t("Try again!", { email: t("Company email") }),
         type: "error",
         duration: 9000,
         closable: true,

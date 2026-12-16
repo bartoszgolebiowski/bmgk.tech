@@ -201,14 +201,14 @@ const VassHero = () => {
                 </Flex>
                 <Text
                   fontFamily="mono"
-                  fontSize="10px"
+                  fontSize="xs"
                   letterSpacing="0.1em"
                   textTransform="uppercase"
                   color="whiteAlpha.500"
                 >
                   vass-plc-creator
                 </Text>
-                <Text fontFamily="mono" fontSize="10px" color="brand.300">
+                <Text fontFamily="mono" fontSize="xs" color="brand.300">
                   core
                 </Text>
               </Flex>
@@ -233,7 +233,7 @@ const VassHero = () => {
                       <StepIcon width={20} height={20} color="brand.300" />
                       <Text
                         fontFamily="mono"
-                        fontSize="10px"
+                        fontSize="xs"
                         letterSpacing="0.06em"
                         textTransform="uppercase"
                         color="whiteAlpha.700"
@@ -266,7 +266,7 @@ const VassHero = () => {
                     >
                       <Text
                         fontFamily="mono"
-                        fontSize="9px"
+                        fontSize="xs"
                         letterSpacing="0.12em"
                         textTransform="uppercase"
                         color="whiteAlpha.400"
@@ -298,7 +298,7 @@ const VassHero = () => {
                   bg="accent.500"
                   color="ink.900"
                   fontFamily="mono"
-                  fontSize="11px"
+                  fontSize="xs"
                   fontWeight={700}
                   letterSpacing="0.1em"
                   textTransform="uppercase"
@@ -313,10 +313,10 @@ const VassHero = () => {
                   { mark: "→", text: "ready for TIA Portal", tone: "accent.300" },
                 ].map((log) => (
                   <Flex key={log.text} gap={2} mt={2}>
-                    <Text color={log.tone} fontFamily="mono" fontSize="11px">
+                    <Text color={log.tone} fontFamily="mono" fontSize="xs">
                       {log.mark}
                     </Text>
-                    <Text fontFamily="mono" fontSize="11px" color="whiteAlpha.600">
+                    <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.600">
                       {log.text}
                     </Text>
                   </Flex>

@@ -95,7 +95,7 @@ const AboutUs = () => {
                   <Text
                     mt={1}
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     letterSpacing="0.12em"
                     textTransform="uppercase"
                     color="ink.500"
@@ -154,7 +154,7 @@ const AboutUs = () => {
                     <Box boxSize="1.5" borderRadius="full" bg="brand.500" />
                     <Text
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       fontWeight={700}
                       letterSpacing="0.12em"
                       textTransform="uppercase"
@@ -163,7 +163,7 @@ const AboutUs = () => {
                       {t("About us panel label")}
                     </Text>
                   </Flex>
-                  <Text fontFamily="mono" fontSize="10px" color="ink.400">
+                  <Text fontFamily="mono" fontSize="xs" color="ink.400">
                     01 / 03
                   </Text>
                 </Flex>
@@ -211,14 +211,14 @@ const AboutUs = () => {
                 >
                   <Text
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     letterSpacing="0.1em"
                     textTransform="uppercase"
                     color="ink.500"
                   >
                     Standard → Generator → TIA Portal
                   </Text>
-                  <Text fontFamily="mono" fontSize="10px" color="ink.400">
+                  <Text fontFamily="mono" fontSize="xs" color="ink.400">
                     BMGK
                   </Text>
                 </Flex>

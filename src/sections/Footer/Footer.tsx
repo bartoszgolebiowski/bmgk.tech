@@ -9,20 +9,27 @@ import {
   Stack,
   Text,
 } from "@chakra-ui/react";
+import { useRouter } from "next/router";
 import { useTranslation } from "next-i18next/pages";
 
 const Footer = () => {
   const { t } = useTranslation();
+  const router = useRouter();
   const year = new Date().getFullYear();
 
+  // The section anchors only exist on the home page; elsewhere they
+  // need the page in front of the hash or the link does nothing.
+  const sectionHref = (id: string) =>
+    router.pathname === "/" ? `#${id}` : `/#${id}`;
+
   const links = [
-    { href: "#aboutUs", label: t("About us") },
-    { href: "#services", label: t("Services") },
-    { href: "#platform", label: t("Platform") },
-    { href: "#products", label: t("Products") },
-    { href: "#custom", label: t("Custom") },
-    { href: "#downloads", label: t("Downloads") },
-    { href: "#contact", label: t("Contact") },
+    { href: sectionHref("aboutUs"), label: t("About us") },
+    { href: sectionHref("services"), label: t("Services") },
+    { href: sectionHref("platform"), label: t("Platform") },
+    { href: sectionHref("products"), label: t("Products") },
+    { href: sectionHref("custom"), label: t("Custom") },
+    { href: sectionHref("downloads"), label: t("Downloads") },
+    { href: sectionHref("contact"), label: t("Contact") },
   ];
 
   return (

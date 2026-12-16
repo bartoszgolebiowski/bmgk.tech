@@ -22,7 +22,6 @@ import {
   ExternalLinkIcon,
   ImportIcon,
   SlidersIcon,
-  SparklesIcon,
   UploadIcon,
 } from "../components/Icons";
 import { requestContactPrefill } from "../utils/contactPrefill";
@@ -163,44 +162,6 @@ const Downloads = () => {
                 {t("Downloads description")}
               </Text>
             </Box>
-
-            <Flex
-              align="center"
-              gap={3}
-              px={4}
-              py={3}
-              borderRadius="2xl"
-              bg="whiteAlpha.50"
-              borderWidth="1px"
-              borderColor="whiteAlpha.200"
-              maxW={{ base: "full", lg: "xs" }}
-            >
-              <Flex
-                flexShrink={0}
-                align="center"
-                justify="center"
-                boxSize="10"
-                borderRadius="xl"
-                bg="rgba(76,175,80,0.14)"
-                color="brand.300"
-              >
-                <SparklesIcon width={20} height={20} />
-              </Flex>
-              <Box>
-                <Text
-                  fontSize="xs"
-                  fontWeight={700}
-                  letterSpacing="0.06em"
-                  textTransform="uppercase"
-                  color="whiteAlpha.500"
-                >
-                  VASS
-                </Text>
-                <Text fontSize="sm" color="whiteAlpha.900" lineHeight="short">
-                  {t("Download tutorial coming")}
-                </Text>
-              </Box>
-            </Flex>
           </Flex>
         </Reveal>
 

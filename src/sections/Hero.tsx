@@ -209,7 +209,7 @@ const Hero = () => {
                 <Box boxSize="1.5" borderRadius="full" bg="accent.400" />
                 <Text
                   fontFamily="mono"
-                  fontSize="11px"
+                  fontSize="xs"
                   letterSpacing="0.08em"
                   textTransform="uppercase"
                   color="whiteAlpha.500"
@@ -237,7 +237,7 @@ const Hero = () => {
                     <Box boxSize="2" borderRadius="full" bg="brand.400" />
                     <Text
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       fontWeight={700}
                       letterSpacing="0.12em"
                       textTransform="uppercase"
@@ -265,7 +265,7 @@ const Hero = () => {
                     <SparklesIcon width={12} height={12} color="#ffc266" />
                     <Text
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       fontWeight={700}
                       letterSpacing="0.12em"
                       textTransform="uppercase"
@@ -297,7 +297,7 @@ const Hero = () => {
                       px={2.5}
                       py={1}
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       fontWeight={600}
                       letterSpacing="0.06em"
                       textTransform="uppercase"
@@ -345,7 +345,7 @@ const Hero = () => {
                   </Flex>
                   <Text
                     fontFamily="mono"
-                    fontSize="11px"
+                    fontSize="xs"
                     color="whiteAlpha.600"
                     letterSpacing="0.04em"
                   >
@@ -353,7 +353,7 @@ const Hero = () => {
                   </Text>
                   <Text
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     color="brand.300"
                     letterSpacing="0.08em"
                     textTransform="uppercase"
@@ -400,7 +400,7 @@ const Hero = () => {
                     borderWidth="1px"
                     borderColor="whiteAlpha.200"
                   >
-                    <Flex justify="space-between" gap={3} fontSize="11px">
+                    <Flex justify="space-between" gap={3} fontSize="xs">
                       <Text color="whiteAlpha.500" textTransform="uppercase">
                         {t("Hero console output label")}
                       </Text>
@@ -423,7 +423,7 @@ const Hero = () => {
                 >
                   <Text
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     letterSpacing="0.1em"
                     textTransform="uppercase"
                     color="whiteAlpha.500"
@@ -434,7 +434,7 @@ const Hero = () => {
                     <Box boxSize="1.5" borderRadius="full" bg="brand.400" />
                     <Text
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       letterSpacing="0.08em"
                       textTransform="uppercase"
                       color="brand.300"
@@ -444,35 +444,6 @@ const Hero = () => {
                   </Flex>
                 </Flex>
               </Box>
-
-              <Flex
-                display={{ base: "none", md: "flex" }}
-                position="absolute"
-                top="-1rem"
-                right="-0.75rem"
-                zIndex={1}
-                align="center"
-                gap={2}
-                bg="#0d1a26"
-                borderWidth="1px"
-                borderColor="rgba(245,168,58,0.35)"
-                borderRadius="md"
-                px={3}
-                py={2}
-                boxShadow="0 18px 40px -20px rgba(0,0,0,0.8)"
-              >
-                <SparklesIcon width={14} height={14} color="#ffc266" />
-                <Text
-                  fontFamily="mono"
-                  fontSize="10px"
-                  fontWeight={700}
-                  letterSpacing="0.1em"
-                  textTransform="uppercase"
-                  color="accent.300"
-                >
-                  {t("Hero console ai badge")}
-                </Text>
-              </Flex>
             </Box>
           </Reveal>
         </Grid>

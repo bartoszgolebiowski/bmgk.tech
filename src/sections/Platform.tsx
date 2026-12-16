@@ -227,14 +227,14 @@ const Platform = () => {
                   </Flex>
                   <Text
                     fontFamily="mono"
-                    fontSize="10px"
+                    fontSize="xs"
                     letterSpacing="0.1em"
                     textTransform="uppercase"
                     color="whiteAlpha.500"
                   >
                     {t("Platform preview label")}
                   </Text>
-                  <Text fontFamily="mono" fontSize="10px" color="brand.300">
+                  <Text fontFamily="mono" fontSize="xs" color="brand.300">
                     v0.x
                   </Text>
                 </Flex>
@@ -264,7 +264,7 @@ const Platform = () => {
                     >
                       <Text
                         fontFamily="mono"
-                        fontSize="10px"
+                        fontSize="xs"
                         letterSpacing="0.06em"
                         textTransform="uppercase"
                         color={index === 0 ? "whiteAlpha.800" : "whiteAlpha.400"}
@@ -297,7 +297,7 @@ const Platform = () => {
                       >
                         <Text
                           fontFamily="mono"
-                          fontSize="9px"
+                          fontSize="xs"
                           letterSpacing="0.12em"
                           textTransform="uppercase"
                           color="whiteAlpha.400"
@@ -326,7 +326,7 @@ const Platform = () => {
                     bg="accent.500"
                     color="ink.900"
                     fontFamily="mono"
-                    fontSize="11px"
+                    fontSize="xs"
                     fontWeight={700}
                     letterSpacing="0.1em"
                     textTransform="uppercase"
@@ -342,7 +342,7 @@ const Platform = () => {
                     borderColor="whiteAlpha.200"
                     borderRadius="md"
                     fontFamily="mono"
-                    fontSize="11px"
+                    fontSize="xs"
                     lineHeight="tall"
                   >
                     {[
@@ -364,7 +364,7 @@ const Platform = () => {
               <Text
                 mt={3}
                 fontFamily="mono"
-                fontSize="10px"
+                fontSize="xs"
                 letterSpacing="0.06em"
                 color="whiteAlpha.400"
                 lineHeight="tall"
@@ -428,7 +428,7 @@ const StackTools = () => {
                   px={2}
                   py={1}
                   fontFamily="mono"
-                  fontSize="9px"
+                  fontSize="xs"
                   fontWeight={700}
                   letterSpacing="0.08em"
                   textTransform="uppercase"

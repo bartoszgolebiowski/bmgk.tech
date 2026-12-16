@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "targets": [
+    "pages\\index.tsx",
+    "pages\\vass.tsx",
+    "src\\sections",
+    "src\\components",
+    "public\\static\\locales"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "pages/index.tsx",
+      "file": "pages/index.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/BMGK.ico",
+      "line": 44,
+      "file": "pages/index.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "main",
+      "line": 86,
+      "file": "pages/index.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "pages/vass.tsx",
+      "file": "pages/vass.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/BMGK.ico",
+      "line": 43,
+      "file": "pages/vass.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "main",
+      "line": 84,
+      "file": "pages/vass.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/AboutUs.tsx",
+      "file": "src/sections/AboutUs.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "aboutUs",
+      "line": 21,
+      "file": "src/sections/AboutUs.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Contact.tsx",
+      "file": "src/sections/Contact.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "https://www.linkedin.com/company/bmgk/?viewAsMember=true",
+      "line": 94,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact",
+      "line": 22,
+      "file": "src/sections/Contact.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/CustomSolutions.tsx",
+      "file": "src/sections/CustomSolutions.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 227,
+      "file": "src/sections/CustomSolutions.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 367,
+      "file": "src/sections/CustomSolutions.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick requestContactPrefill",
+      "line": 228,
+      "file": "src/sections/CustomSolutions.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick requestContactPrefill",
+      "line": 368,
+      "file": "src/sections/CustomSolutions.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "custom",
+      "line": 30,
+      "file": "src/sections/CustomSolutions.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Downloads.tsx",
+      "file": "src/sections/Downloads.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 311,
+      "file": "src/sections/Downloads.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick requestContactPrefill",
+      "line": 312,
+      "file": "src/sections/Downloads.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "downloads",
+      "line": 77,
+      "file": "src/sections/Downloads.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Footer/Footer.tsx",
+      "file": "src/sections/Footer/Footer.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 39,
+      "file": "src/sections/Footer/Footer.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "https://www.linkedin.com/company/bmgk/?viewAsMember=true",
+      "line": 114,
+      "file": "src/sections/Footer/Footer.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Header/Header.tsx",
+      "file": "src/sections/Header/Header.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#hero",
+      "line": 93,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 158,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 269,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpen",
+      "line": 170,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenChange setOpen",
+      "line": 181,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onClose",
+      "line": 257,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onClose",
+      "line": 269,
+      "file": "src/sections/Header/Header.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Hero.tsx",
+      "file": "src/sections/Hero.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 179,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "link",
+      "value": "#platform",
+      "line": 199,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick requestContactPrefill",
+      "line": 180,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hero",
+      "line": 45,
+      "file": "src/sections/Hero.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Platform.tsx",
+      "file": "src/sections/Platform.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "platform",
+      "line": 91,
+      "file": "src/sections/Platform.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Products.tsx",
+      "file": "src/sections/Products.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "products",
+      "line": 49,
+      "file": "src/sections/Products.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/Services.tsx",
+      "file": "src/sections/Services.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#contact",
+      "line": 200,
+      "file": "src/sections/Services.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "services",
+      "line": 50,
+      "file": "src/sections/Services.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassAudience.tsx",
+      "file": "src/sections/vass/VassAudience.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "audience",
+      "line": 19,
+      "file": "src/sections/vass/VassAudience.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassCta.tsx",
+      "file": "src/sections/vass/VassCta.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/#contact",
+      "line": 105,
+      "file": "src/sections/vass/VassCta.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cta",
+      "line": 20,
+      "file": "src/sections/vass/VassCta.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassFeatures.tsx",
+      "file": "src/sections/vass/VassFeatures.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "features",
+      "line": 33,
+      "file": "src/sections/vass/VassFeatures.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassHero.tsx",
+      "file": "src/sections/vass/VassHero.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "/#contact",
+      "line": 162,
+      "file": "src/sections/vass/VassHero.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hero",
+      "line": 42,
+      "file": "src/sections/vass/VassHero.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassPremium.tsx",
+      "file": "src/sections/vass/VassPremium.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "premium",
+      "line": 154,
+      "file": "src/sections/vass/VassPremium.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassScreenshots.tsx",
+      "file": "src/sections/vass/VassScreenshots.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "screenshots",
+      "line": 278,
+      "file": "src/sections/vass/VassScreenshots.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/sections/vass/VassWorkflow.tsx",
+      "file": "src/sections/vass/VassWorkflow.tsx",
+      "line": 1
+    },
+    {
+      "kind": "id",
+      "value": "workflow",
+      "line": 35,
+      "file": "src/sections/vass/VassWorkflow.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/BackToTop.tsx",
+      "file": "src/components/BackToTop.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick scrollToTop",
+      "line": 63,
+      "file": "src/components/BackToTop.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ContactForm.tsx",
+      "file": "src/components/ContactForm.tsx",
+      "line": 1
+    },
+    {
+      "kind": "field",
+      "value": "name",
+      "line": 157,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "email",
+      "line": 182,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "message",
+      "line": 209,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "field",
+      "value": "company",
+      "line": 242,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 150,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 161,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 187,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 216,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange handleChange",
+      "line": 246,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-name-error",
+      "line": 171,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-email-error",
+      "line": 198,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-message-error",
+      "line": 226,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "contact-company",
+      "line": 243,
+      "file": "src/components/ContactForm.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/CookieBanner.tsx",
+      "file": "src/components/CookieBanner.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick decide",
+      "line": 82,
+      "file": "src/components/CookieBanner.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick decide",
+      "line": 94,
+      "file": "src/components/CookieBanner.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/Icons.tsx",
+      "file": "src/components/Icons.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/LanguageSelect.tsx",
+      "file": "src/components/LanguageSelect.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick changeLanguage",
+      "line": 67,
+      "file": "src/components/LanguageSelect.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ProductDescriptionList.tsx",
+      "file": "src/components/ProductDescriptionList.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/ProductItem.tsx",
+      "file": "src/components/ProductItem.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/Reveal.tsx",
+      "file": "src/components/Reveal.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/SectionHeading.tsx",
+      "file": "src/components/SectionHeading.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "src/components/SkipLink.tsx",
+      "file": "src/components/SkipLink.tsx",
+      "line": 1
+    },
+    {
+      "kind": "link",
+      "value": "#main",
+      "line": 32,
+      "file": "src/components/SkipLink.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "src/components/Toaster.tsx",
+      "file": "src/components/Toaster.tsx",
+      "line": 1
+    }
+  ]
+}

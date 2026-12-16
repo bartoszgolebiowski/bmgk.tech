@@ -42,7 +42,7 @@ const Frame = ({ label, children }: { label: string; children: React.ReactNode }
       </Flex>
       <Text
         fontFamily="mono"
-        fontSize="10px"
+        fontSize="xs"
         letterSpacing="0.1em"
         textTransform="uppercase"
         color="whiteAlpha.500"
@@ -87,14 +87,14 @@ const StructureMock = () => (
         <Flex key={t} align="center" gap={2} py={1.5}>
           <Box w={d * 8} flexShrink={0} />
           <Node color={d === 3 ? "accent.400" : "brand.400"} />
-          <Text fontFamily="mono" fontSize="10px" color="whiteAlpha.700">
+          <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.700">
             {t}
           </Text>
         </Flex>
       ))}
     </Box>
     <Box flex={1} p={4}>
-      <Text fontFamily="mono" fontSize="9px" color="whiteAlpha.400" mb={3}>
+      <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.400" mb={3}>
         part-flow
       </Text>
       {/* mini part-flow: vertical chain of nodes */}
@@ -112,7 +112,7 @@ const StructureMock = () => (
               bg="whiteAlpha.50"
             >
               <Node color={i % 2 === 0 ? "brand.400" : "accent.400"} />
-              <Text fontFamily="mono" fontSize="10px" color="whiteAlpha.700">
+              <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.700">
                 step-0{i + 1}
               </Text>
             </Flex>
@@ -145,7 +145,7 @@ const PartFlowMock = () => (
           >
             <Text
               fontFamily="mono"
-              fontSize="10px"
+              fontSize="xs"
               color={tone === "brand" ? "brand.200" : "accent.300"}
             >
               {t}
@@ -170,7 +170,7 @@ const PartFlowMock = () => (
     >
       <Text
         fontFamily="mono"
-        fontSize="9px"
+        fontSize="xs"
         letterSpacing="0.12em"
         textTransform="uppercase"
         color="accent.300"
@@ -187,7 +187,7 @@ const PartFlowMock = () => (
             borderWidth="1px"
             borderColor="whiteAlpha.300"
             fontFamily="mono"
-            fontSize="10px"
+            fontSize="xs"
             color="whiteAlpha.700"
           >
             {s}
@@ -210,7 +210,7 @@ const GenerateMock = () => (
       bg="accent.500"
       color="ink.900"
       fontFamily="mono"
-      fontSize="11px"
+      fontSize="xs"
       fontWeight={700}
       letterSpacing="0.1em"
       textTransform="uppercase"
@@ -237,7 +237,7 @@ const GenerateMock = () => (
         <Text fontFamily="mono" fontSize="sm" color="brand.200">
           line-42_vass.s7z
         </Text>
-        <Text fontFamily="mono" fontSize="10px" color="whiteAlpha.500">
+        <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.500">
           ready for TIA Project Importer
         </Text>
       </Box>
@@ -251,10 +251,10 @@ const GenerateMock = () => (
         { m: "→", t: ".s7z packed", c: "accent.300" },
       ].map((log) => (
         <Flex key={log.t} gap={2} mb={1.5}>
-          <Text fontFamily="mono" fontSize="11px" color={log.c}>
+          <Text fontFamily="mono" fontSize="xs" color={log.c}>
             {log.m}
           </Text>
-          <Text fontFamily="mono" fontSize="11px" color="whiteAlpha.600">
+          <Text fontFamily="mono" fontSize="xs" color="whiteAlpha.600">
             {log.t}
           </Text>
         </Flex>
@@ -320,7 +320,7 @@ const VassScreenshots = () => {
           mt={6}
           textAlign="center"
           fontFamily="mono"
-          fontSize="10px"
+          fontSize="xs"
           letterSpacing="0.06em"
           color="whiteAlpha.400"
           lineHeight="tall"

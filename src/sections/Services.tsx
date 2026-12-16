@@ -24,6 +24,7 @@ const SERVICES = [
     tag: "GENERATOR",
     title: "ServiceGeneratorTitle",
     description: "ServiceGeneratorDesc",
+    linkLabel: "ServiceGeneratorLink",
     icon: CodeIcon,
     href: "#platform",
   },
@@ -31,6 +32,7 @@ const SERVICES = [
     tag: "SOFTWARE",
     title: "ServiceSoftwareTitle",
     description: "ServiceSoftwareDesc",
+    linkLabel: "ServiceSoftwareLink",
     icon: MonitorIcon,
     href: "#platform",
   },
@@ -38,6 +40,7 @@ const SERVICES = [
     tag: "PLC",
     title: "ServicePlcTitle",
     description: "ServicePlcDesc",
+    linkLabel: "ServicePlcLink",
     icon: CpuIcon,
     href: "#contact",
   },
@@ -64,7 +67,7 @@ const Services = () => {
           gap={5}
         >
           {SERVICES.map(
-            ({ tag, title, description, icon: ServiceIcon, href }, index) => (
+            ({ tag, title, description, linkLabel, icon: ServiceIcon, href }, index) => (
               <Reveal key={title} delay={index * 0.05}>
                 <Flex
                   asChild
@@ -98,7 +101,7 @@ const Services = () => {
                       </Flex>
                       <Text
                         fontFamily="mono"
-                        fontSize="10px"
+                        fontSize="xs"
                         fontWeight={700}
                         letterSpacing="0.14em"
                         color="ink.400"
@@ -109,7 +112,7 @@ const Services = () => {
 
                     <Text
                       fontFamily="mono"
-                      fontSize="10px"
+                      fontSize="xs"
                       fontWeight={700}
                       letterSpacing="0.14em"
                       textTransform="uppercase"
@@ -134,7 +137,7 @@ const Services = () => {
                       fontWeight={600}
                       color="ink.800"
                     >
-                      {t("Services card link")}
+                      {t(linkLabel)}
                       <ArrowRightIcon width={15} height={15} />
                     </Flex>
                   </a>
