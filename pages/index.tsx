@@ -41,7 +41,7 @@ function Home() {
   return (
     <Box minH="100vh" display="flex" flexDirection="column">
       <Head>
-        <link rel="icon" href="/BMGK.ico" />
+        <link rel="icon" href="/BMGK.ico?v=2" />
 
         {/* Keep meta tags directly inside Head so they are processed reliably. */}
         <title>{title}</title>

@@ -40,7 +40,7 @@ function VassPage() {
   return (
     <Box minH="100vh" display="flex" flexDirection="column">
       <Head>
-        <link rel="icon" href="/BMGK.ico" />
+        <link rel="icon" href="/BMGK.ico?v=2" />
 
         <title>{title}</title>
         <meta name="description" content={description} />
