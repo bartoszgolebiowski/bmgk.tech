@@ -45,7 +45,7 @@ const Footer = () => {
             >
               <a href="#hero">
                 <img
-                  src="/svg/BMGK.svg"
+                  src="/svg/BMGK-plain.svg"
                   alt="BMGK.tech"
                   width={66}
                   height={30}

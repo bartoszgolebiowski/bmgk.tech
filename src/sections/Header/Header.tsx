@@ -110,7 +110,7 @@ const Header = () => {
               _hover={{ textDecoration: "none" }}
             >
               <img
-                src="/svg/BMGK.svg"
+                src="/svg/BMGK-plain.svg"
                 alt="BMGK.tech"
                 width={71}
                 height={32}
@@ -214,7 +214,7 @@ const Header = () => {
             <Drawer.Header borderBottomWidth="1px" borderColor="ink.100">
               <Drawer.Title>
                 <img
-                  src="/svg/BMGK.svg"
+                  src="/svg/BMGK-plain.svg"
                   alt="BMGK.tech"
                   width={62}
                   height={28}
